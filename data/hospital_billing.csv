@@ -1,0 +1,12 @@
+
+Bill_ID,Patient_Name,Department,Bill_Amount,Paid_Amount,Status,Date
+1,Patient A,Cardiology,25000,25000,Paid,2026-12-01
+2,Patient B,Neurology,18000,10000,Pending,2026-12-02
+3,Patient C,Orthopedics,30000,20000,Pending,2026-12-03
+4,Patient D,General Medicine,5000,5000,Paid,2026-12-04
+5,Patient E,Pediatrics,12000,7000,Pending,2026-12-05
+6,Patient F,Cardiology,22000,15000,Pending,2026-12-06
+7,Patient G,Neurology,16000,16000,Paid,2026-12-07
+8,Patient H,Orthopedics,35000,25000,Pending,2026-12-08
+9,Patient I,General Medicine,8000,8000,Paid,2026-12-09
+10,Patient J,Pediatrics,14000,9000,Pending,2026-12-10

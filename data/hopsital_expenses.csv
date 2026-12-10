@@ -1,0 +1,12 @@
+
+Expense_ID,Category,Department,Amount,Date
+1,Medicines,Pharmacy,15000,2026-12-01
+2,Electricity,Administration,8000,2026-12-02
+3,Equipment,Cardiology,20000,2026-12-03
+4,Staff Salary,Administration,35000,2026-12-04
+5,Maintenance,General Medicine,7000,2026-12-05
+6,Medicines,Pharmacy,12000,2026-12-06
+7,Equipment,Neurology,18000,2026-12-07
+8,Electricity,Administration,8500,2026-12-08
+9,Maintenance,Orthopedics,6000,2026-12-09
+10,Staff Salary,Administration,35000,2026-12-10
